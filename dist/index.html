@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Eye Motion Prototype</title>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.9.4/lib/p5.min.js"></script>
+    <script type="module" crossorigin src="/assets/index-wHCmZOx_.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-_FZGUhF_.css">
+  </head>
+  <body>
+    <main id="app" class="hud-visible">
+      <section class="hud">
+        <div class="brand">
+          <div class="eyemark"></div>
+          <div>
+            <h1>Eye Motion Prototype</h1>
+            <p>Webcam-based eye motion preview for p5.js</p>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button id="start-button" class="primary">Start Camera</button>
+          <button id="calibrate-button" class="secondary">Start Calibration</button>
+          <button id="capture-button" class="secondary">Capture Point</button>
+          <button id="reset-button" class="secondary">Reset View</button>
+          <button id="clear-calibration-button" class="secondary">Clear Calibration</button>
+        </div>
+
+        <div class="stats">
+          <div class="stat">
+            <span class="label">Status</span>
+            <span id="status-value" class="value">Waiting</span>
+          </div>
+          <div class="stat">
+            <span class="label">Calibration</span>
+            <span id="calibration-value" class="value">Idle</span>
+          </div>
+          <div class="stat">
+            <span class="label">Face</span>
+            <span id="face-value" class="value">Not detected</span>
+          </div>
+          <div class="stat">
+            <span class="label">Gaze</span>
+            <span id="gaze-value" class="value">0.50, 0.50</span>
+          </div>
+        </div>
+
+        <p class="note">
+          This is a camera-based prototype. It estimates eye motion from iris landmarks, not medical-grade gaze tracking.
+        </p>
+      </section>
+
+      <div id="canvas-host" aria-label="Eye motion canvas"></div>
+    </main>
+  </body>
+</html>
